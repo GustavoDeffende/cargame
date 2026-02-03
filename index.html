@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Ultra Racing 3D - Carreira</title>
+<style>
+body { margin:0; overflow:hidden; font-family:Arial; background:#000; }
+#menu { position:fixed; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:center; background:#111; color:white; z-index:10; }
+button { padding:14px 30px; font-size:18px; margin:10px; cursor:pointer; }
+#hud { position:fixed; top:10px; left:10px; color:white; display:none; z-index:5; }
+#back { position:fixed; top:10px; right:10px; z-index:5; display:none; }
+</style>
+</head>
+<body>
+
+<div id="menu">
+  <h1>🏎️ ULTRA RACING 3D</h1>
+  <button onclick="startFreeMode()">Andar Livre</button>
+  <button onclick="startCareer()">Modo Carreira</button>
+</div>
+
+<div id="hud">
+  Velocidade: <span id="speed">0</span><br>
+  Posição: <span id="position">1</span><br>
+  Volta: <span id="lap">0</span>/<span id="maxLap">3</span>
+</div>
+
+<button id="back" onclick="location.reload()">Menu</button>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
